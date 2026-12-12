@@ -72,15 +72,9 @@
       </td>
     </tr>
     <tr>
-      <td align="center"><b>⚙️ Backend</b></td>
+      <td align="center"><b>⚙️ Backend & Databases</b></td>
       <td>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi,nodejs,express"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>🗄️ Databases</b></td>
-      <td>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,mongodb"/>
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi,nodejs,express,postgres,mongodb,jwt"/>
       </td>
     </tr>
     <tr>
@@ -92,7 +86,7 @@
     <tr>
       <td align="center"><b>🧰 Tools</b></td>
       <td>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=git,vscode,jupyter,postman,vercel"/>
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=git,opencode,vscode,jupyter,postman,vercel"/>
       </td>
     </tr>
   </table>
