@@ -6,37 +6,51 @@
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=00F5FF&center=true&vCenter=true&width=760&height=50&lines=%3E+print('Hello%2C+World!')+%F0%9F%91%8B;%3E+Backend+Engineering+%26+AI/ML+%F0%9F%A4%96;%3E+Aiming+for+Backend+%26+AI/ML+Roles+%F0%9F%9A%80;%3E+Learn+%7C+Build+%7C+Break+%7C+Fix+%7C+Reapeat+%F0%9F%92%A1" alt="Typing animation"/>
   </a>
-
-  <br/>
-
-  <img src="https://komarev.com/ghpvc/?username=proshanta-pal19&label=Profile%20Views&color=a855f7&style=for-the-badge" alt="Profile views"/>
-
 </div>
 
 <!-- About Me -->
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.webp" width="20" height="20"  alt="about me"/> About Me
 
-```python
-# ~/about_me.py
-class Engineer:
-    def __init__(self):
-        self.name     = "Proshanta Pal"
-        self.role     = "CS Student"
-        self.location = "Chattogram, Bangladesh"
-        self.learning = ["Python OOP", "Data Structures & Algorithms", "AI/ML"]
-        self.goal     = "Crack AI/ML roles"
+<table>
+<tr>
+<td width="65%" valign="middle">
 
-    def __str__(self):
-        return "Curious. Consistent. Compounding"
+  ```python
+  # ~/about_me.py
+  
+  class Engineer:
+      def __init__(self):
+          self.name = "Proshanta Pal"
+          self.role = "Computer Science Student"
+          self.expertise = [ "Python", "FastAPI", "Node.js", "PostgreSQL" ]
+          self.learning = [ "Machine Learning", "Generative AI", "System Design" ]
+          self.goal = "Backend & AI/ML Engineering"
+  
+      def __str__(self):
+          return "Curious. Consistent. Compounding."
+  
+  print(Engineer())
+  ```
+</td>
 
-print(Engineer())
-```
+<td width="35%" align="center" valign="middle">
+  <img
+    src="https://img.magnific.com/free-vector/cute-man-working-laptop-cartoon-vector-icon-illustration-people-technology-icon-concept-isolated_138676-9123.jpg?semt=ais_hybrid&w=740&q=80"
+    width="100%"
+    alt="profile image"
+  />
+</td>
+</tr>
+</table>
 
-- 🔭**Currently working on:** Python, FastAPI, SQL
-- 🌱 **Currently learning:** Machine Learning
-- 🎯 **Goal:** Land a remote Backend & AI/ML role
-- 💬 **Ask me about:** Python, JavaScript, OOP
+### 🚀 What I'm Up To
+
+- 🔭 **Currently working on:** Python, FastAPI, SQL
+- 🌱 **Currently learning:** ML, Gen AI, System Design
+- 🎯 **Goal:**  Aiming for Backend & AI/ML role
+- 💬 **Ask me about:** Python, JavaScript, SQL
 - ⚡ **Fun fact:** I debug with `print()` and I'm not ashamed 😄
+
 
 <br/>
 
@@ -48,19 +62,13 @@ print(Engineer())
     <tr>
       <td align="center" width="170"><b>💻 Languages</b></td>
       <td>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=cpp,py,js,ts"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>🤖 AI / ML</b></td>
-      <td>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy,pandas,matplotlib,seaborn,scikitlearn"/>
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=cpp,py,js"/>
       </td>
     </tr>
     <tr>
       <td align="center"><b>🖥️ Frontend</b></td>
       <td>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=tailwind,react,next"/>
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=tailwind,react,ts,next"/>
       </td>
     </tr>
     <tr>
@@ -72,13 +80,19 @@ print(Engineer())
     <tr>
       <td align="center"><b>🗄️ Databases</b></td>
       <td>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,mongodb"/>
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,mongodb"/>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>🤖 AI / ML</b></td>
+      <td>
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy,pandas,matplotlib,seaborn,scikitlearn,tensorflow"/>
       </td>
     </tr>
     <tr>
       <td align="center"><b>🧰 Tools</b></td>
       <td>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,vscode,jupyter,postman,vercel"/>
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=git,vscode,jupyter,postman,vercel"/>
       </td>
     </tr>
   </table>
