@@ -127,7 +127,6 @@
         <table>
           <tr>
             <td align="center" width="90"><img src="https://skillicons.dev/icons?i=git" width="32" height="32" alt="Git" /><br><code>Git</code></td>
-            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=github" width="32" height="32" alt="GitHub" /><br><code>Git</code></td>
             <td align="center" width="90"><img src="https://skillicons.dev/icons?i=docker" width="32" height="32" alt="Docker" /><br><code>Docker</code></td>
             <td align="center" width="90"><img src="https://skillicons.dev/icons?i=linux" width="32" height="32" alt="Linux" /><br><code>Linux</code></td>
             <td align="center" width="90"><img src="https://skillicons.dev/icons?i=postman" width="32" height="32" alt="Postman" /><br><code>Postman</code></td>
