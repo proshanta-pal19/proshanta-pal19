@@ -113,7 +113,6 @@
             <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" /><br><code>NumPy</code></td>
             <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="32" height="32" alt="Pandas" /><br><code>Pandas</code></td>
             <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="32" height="32" alt="Matplotlib" /><br><code>Matplotlib</code></td>
-            <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/seaborn/seaborn-original.svg" width="32" height="32" alt="Seaborn" /><br><code>Seaborn</code></td>
             <td align="center" width="130"><img src="https://skillicons.dev/icons?i=sklearn" width="32" height="32" alt="Scikit-learn" /><br><code>Scikit-learn</code></td>
             <td align="center" width="90"><img src="https://skillicons.dev/icons?i=tensorflow" width="32" height="32" alt="TensorFlow" /><br><code>TensorFlow</code></td>
             <td align="center" width="90"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/langchain-color.png" width="32" height="32" alt="LangChain" /><br><code>LangChain</code></td>
