@@ -1,6 +1,6 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,100:00F5FF&height=280&section=header&text=Hi,%20I'm%20Proshanta%20Pal&fontSize=76&fontColor=ffffff&fontAlignY=38&animation=twinkling&stroke=a855f7&strokeWidth=2&desc=Backend%20Engineer%20%C2%B7%20AI%20%2F%20ML%20Enthusiast&descSize=24&descAlignY=62" width="100%" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,100:00F5FF&height=280&section=header&text=Hi,%20I'm%20Proshanta%20Pal&fontSize=76&fontColor=ffffff&fontAlignY=38&animation=twinkling&stroke=a855f7&strokeWidth=2&desc=Backend%20AI%20Engineer%20%C2%B7%20AI%20%2F%20ML%20Enthusiast&descSize=24&descAlignY=62" width="100%" alt="header"/>
 
   <!-- Typing animation -->
   <a href="https://git.io/typing-svg">
@@ -22,14 +22,15 @@
       def __init__(self):
           self.name = "Proshanta Pal"
           self.role = "Computer Science Student"
-          self.expertise = [ "Python", "FastAPI", "Node.js", "PostgreSQL" ]
-          self.learning = [ "Machine Learning", "Generative AI", "System Design" ]
-          self.goal = "Backend & AI/ML Engineering"
+          self.expertise = [ "Python", "FastAPI", "Node.js", "Express.js", "SQL" ]
+          self.focus = [ "System Design", "Applied GenAI", "LLMs" ]
+          self.goal = "Backend & AI/ML Engineer"
   
       def __str__(self):
           return "Curious. Consistent. Compounding."
-  
-  print(Engineer())
+
+  me = Engineer()
+  print(me)
   ```
 </td>
 
@@ -43,7 +44,7 @@
 </tr>
 </table>
 
-### 🚀 What I'm Up To
+### 🚀 On my workbench
 
 - 🔭 **Currently working on:** Python, FastAPI, SQL
 - 🌱 **Currently learning:** ML, Gen AI, System Design
@@ -56,41 +57,92 @@
 
 <!-- Tech Stack -->
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.webp" width="20" height="20" alt="tech stack"/> Tech Stack & Tools
+<table>
+  <thead>
+    <tr>
+      <th align="left">Category</th>
+      <th align="left">Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>💻 Languages</strong></td>
+      <td>
+        <table>
+          <tr>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=cpp" width="32" height="32" alt="C++" /><br><code>C++</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=python" width="32" height="32" alt="Python" /><br><code>Python</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=js" width="32" height="32" alt="JavaScript" /><br><code>JavaScript</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=ts" width="32" height="32" alt="TypeScript" /><br><code>TypeScript</code></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>📚 Frontend &amp; UI</strong></td>
+      <td>
+        <table>
+          <tr>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=tailwindcss" width="32" height="32" alt="TailwindCSS" /><br><code>TailwindCSS</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=react" width="32" height="32" alt="React" /><br><code>React</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=nextjs" width="32" height="32" alt="NextJS" /><br><code>NextJS</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=vite" width="32" height="32" alt="Vite" /><br><code>Vite</code></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>⚙️ Backend &amp; DB</strong></td>
+      <td>
+        <table>
+          <tr>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=nodejs" width="32" height="32" alt="NodeJS" /><br><code>NodeJS</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=expressjs" width="32" height="32" alt="ExpressJS" /><br><code>ExpressJS</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=fastapi" width="32" height="32" alt="FastAPI" /><br><code>FastAPI</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=postgresql" width="32" height="32" alt="PostgreSQL" /><br><code>PostgreSQL</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=mongodb" width="32" height="32" alt="MongoDB" /><br><code>MongoDB</code></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>🤖 AI / ML &amp; GenAI</strong></td>
+      <td>
+        <table>
+          <tr>
+            <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" /><br><code>NumPy</code></td>
+            <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="32" height="32" alt="Pandas" /><br><code>Pandas</code></td>
+            <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="32" height="32" alt="Matplotlib" /><br><code>Matplotlib</code></td>
+            <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/seaborn/seaborn-original.svg" width="32" height="32" alt="Seaborn" /><br><code>Seaborn</code></td>
+            <td align="center" width="130"><img src="https://skillicons.dev/icons?i=sklearn" width="32" height="32" alt="Scikit-learn" /><br><code>Scikit-learn</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=tensorflow" width="32" height="32" alt="TensorFlow" /><br><code>TensorFlow</code></td>
+            <td align="center" width="90"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/langchain-color.png" width="32" height="32" alt="LangChain" /><br><code>LangChain</code></td>
+            <td align="center" width="90"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/huggingface-color.png" width="32" height="32" alt="HuggingFace" /><br><code>HuggingFace</code></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>🧰 Tools &amp; Deploy</strong></td>
+      <td>
+        <table>
+          <tr>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=git" width="32" height="32" alt="Git" /><br><code>Git</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=github" width="32" height="32" alt="GitHub" /><br><code>Git</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=docker" width="32" height="32" alt="Docker" /><br><code>Docker</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=linux" width="32" height="32" alt="Linux" /><br><code>Linux</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=postman" width="32" height="32" alt="Postman" /><br><code>Postman</code></td>
+            <td align="center" width="120"><img src="https://skillicons.dev/icons?i=vscode" width="32" height="32" alt="VS Code" /><br><code>VS Code</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=anaconda" width="32" height="32" alt="Anaconda" /><br><code>Anaconda</code></td>
+            <td align="center" width="90"><img src="https://skillicons.dev/icons?i=vercel" width="32" height="32" alt="Vercel" /><br><code>Vercel</code></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-<div>
-  <table>
-    <tr>
-      <td align="center" width="170"><b>💻 Languages</b></td>
-      <td>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=cpp,py,js"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>🖥️ Frontend</b></td>
-      <td>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=tailwind,react,ts,next"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>⚙️ Backend & Databases</b></td>
-      <td>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi,nodejs,express,postgres,mongodb,jwt"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>🤖 AI / ML</b></td>
-      <td>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy,pandas,matplotlib,seaborn,scikitlearn,tensorflow"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>🧰 Tools</b></td>
-      <td>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=git,opencode,vscode,jupyter,postman,vercel"/>
-      </td>
-    </tr>
-  </table>
-</div>
+
 
 <!-- Github Stats -->
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.webp" width="20" height="20" alt="github stats"/> GitHub Stats
@@ -110,6 +162,11 @@
   <img src="https://streak-stats.demolab.com?user=proshanta-pal19&theme=tokyonight&hide_border=true&background=0d1117&currStreakLabel=a855f7&fire=f59e0b" alt="GitHub Streak"/>
 
 </div>
+
+<p align="center">
+  <img src="https://stats.pphat.top/graph?username=proshanta-pal19&animate=wave&theme=matrix" alt="graph-pulse" width="100%" />
+</p>
+
 
 <!-- Socials -->
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f587_fe0f/512.webp" width="20" height="20" alt="connect"/> Let's Connect
